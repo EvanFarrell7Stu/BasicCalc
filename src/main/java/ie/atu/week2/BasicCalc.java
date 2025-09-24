@@ -21,7 +21,7 @@ public class BasicCalc {
         System.out.println("Select operator");
         String operation = scan1.next();
 
-    double result=switch(operation){
+    double result=switch(operation) {
         case "add" -> {
             yield firstNum + secondNum;
         }
