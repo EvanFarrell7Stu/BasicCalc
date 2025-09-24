@@ -40,8 +40,9 @@ public class BasicCalc {
             System.out.println("Invalid operation");
         yield 0;
         }
-        System.out.println("Answer is "+  );
+
     };
+        System.out.println("Answer is "+ result );
 
     }
 }
