@@ -21,20 +21,45 @@ public class BasicCalc {
         System.out.println("Select operator");
         String operation = scan1.next();
 
-    double result=switch(operation) {
+    double result=switch(operation) {//Operations
         case "add" -> {
+            yield firstNum + secondNum;
+        }
+        case "+" -> {
             yield firstNum + secondNum;
         }
 
         case "subtract" ->   {
            yield firstNum - secondNum;
         }
+        case "-" ->   {
+            yield firstNum - secondNum;
+        }
 
         case "multiply" ->  {
             yield firstNum * secondNum;
         }
-        case "divide" ->  {
-            yield firstNum / secondNum;
+        case "*" ->  {
+            yield firstNum * secondNum;
+        }
+        case "divide" ->  {//division with divide by 0 error check
+            if(secondNum==0){
+                System.out.println("You can't divide by zero");
+                System.out.println("Re-enter second number");
+                secondNum=scan1.nextDouble();
+                yield firstNum / secondNum;}
+            else{
+                yield firstNum / secondNum;}
+        }
+        case "/" ->  {//division with divide by 0 error check
+            if(secondNum==0){
+
+                System.out.println("You can't divide by zero");
+                System.out.println("Re-enter second number");
+                secondNum=scan1.nextDouble();
+                yield firstNum / secondNum;}
+            else{
+                yield firstNum / secondNum;}
         }
         default -> {
             System.out.println("Invalid operation");
